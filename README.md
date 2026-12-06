@@ -10,5 +10,6 @@ Sakarya ve Kocaeli'deki işletmeler için baskı, davetiye, reklam, web sitesi v
 - [Reklam ajansı seçerken sorulması gereken 8 soru](reklam-ajansi-0.md)
 - [Küçük işletme için web sitesi: hazır site mi, özel tasarım mı?](web-sitesi-ve-seo-2.md)
 - [Web sitesi yaptırmadan önce bilinmesi gereken 6 konu](web-sitesi-ve-seo-0.md)
+- [Sektöre göre işletme web sitesi: olması gerekenler (46 sektör)](sektore-gore-web-sitesi.md)
 - [Ofis ve iş yeri düzeni için kontrol listesi](promosyon-is-kiyafeti-temizlik-2.md)
 - [Kurumsal işletmeler için promosyon, iş kıyafeti ve temizlik: tedarikçi seçme rehberi](promosyon-is-kiyafeti-temizlik-0.md)
